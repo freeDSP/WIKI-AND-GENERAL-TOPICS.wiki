@@ -27,7 +27,7 @@ Mosfet replacement for pass diode
 
 [Link 1](http://www.ti.com/lit/an/slva139/slva139.pdf)
 
-[link 2](https://www.maximintegrated.com/en/app-notes/index.mvp/id/636)
+[Link 2](https://www.maximintegrated.com/en/app-notes/index.mvp/id/636)
 
 ## Passive components 
 
