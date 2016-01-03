@@ -1,4 +1,5 @@
 In the following you’ll find a summary of the current freeDSP plans:
+
 (green = sources tested and available, black = work in progress, gray = on the wish list)
 
 freeDSP motherboards:
