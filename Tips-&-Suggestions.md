@@ -6,7 +6,7 @@
 3. OPA1664
 4. ADA4851-4
 
-## Power supply related
+# Power supply related
 
 Cheap low noise LDO - NCP3337. Seems like a good replacement for LM317
 
@@ -15,12 +15,19 @@ Ultra low noise, very high performance LDO - TPS7A47, its quite pricey.
 Nice buck converter - L6986
 
 What makes this suitable?
+* PMOSFET - which means no BOOST pin - less switching noise
+* current mode control
+* high SW frequency, adjustable too
+* Low noise mode
+* soft start & sequencing 
 
-    * PMOSFET - which means no BOOST pin - less switching noise
-    * current mode control
-    * high SW frequency, adjustable too
-    * Low noise mode
-    * soft start & sequencing 
+**Input polarity protection**
+
+Mosfet replacement for pass diode
+
+[Link 1](http://www.ti.com/lit/an/slva139/slva139.pdf)
+
+[link 2](https://www.maximintegrated.com/en/app-notes/index.mvp/id/636)
 
 ## Passive components 
 
