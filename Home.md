@@ -10,5 +10,5 @@ The Hub
 
 * [DSP Boards](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/DSP-Boards)
 * [Extensions](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/freeDSP-IO-expansions)
-* Common Platform - boards, connectors etc.
+* [Common Platform](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/Common-Platform) - boards, connectors etc.
 * Electronics Tips and suggestions
