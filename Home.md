@@ -8,7 +8,7 @@ also you might find some useful stuff .)
 The Hub
 ===========
 
-* DSP Boards
+* [DSP Boards](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/DSP-Boards)
 * Extensions
-* Common Platform - boards,connectors etc.
+* Common Platform - boards, connectors etc.
 * Electronics Tips and suggestions
