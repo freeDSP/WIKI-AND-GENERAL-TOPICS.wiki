@@ -20,7 +20,7 @@ As discussed at meeting 4.12.2015, the Eurocard PCB format seems to fit very wel
 * Although arbitrary board depth is certainly possible, it's beneficial to stick to standard eurocard depth - 100mm and 160mm. Another popular depth among enclosure manufacturers seems to be 120mm
 * Rounded corners - this eases insertion into enclosures, and looks nice too
 * Mounting hole distance from 100mm edge 5mm
-* Plated mounting holes at audio connectors edge - to provide correct ground path. Plated mounting holes at the inner edge. Ground is closed via the enclosure. More info here
+* Plated mounting holes at audio connectors edge - to provide correct ground path. More info [here](http://audioxpress.com/assets/upload/files/grounding_tutorial.pdf)
 
 
 **Suitable enclosures**
