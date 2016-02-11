@@ -65,6 +65,8 @@ Pin definitions:
 * SDA/SCL - I2C Interface for control purposes
 * MCLK - Master Clock / provided by MCLK distribution circuit on Master to supply Slave with MCLK
 
+Note that (unfortunately) this connector is not compatible with the first generation THT boards (freeDSP CLASSIC)! However, we decided to use it for all new design to ensure that all future boards are as versatile and as compatible as possible.
+
 # Sharing files and licensing
 
 Provide all necessary files in a structured way. E.g., please use separate folders for SOURCES, GERBER, PART LIST, ... like in the [freeDSP-CLASSIC repository](https://github.com/freeDSP/freeDSP-CLASSIC). It is also encouraged to prepare a shopping basket (Reichelt, DigiKey, ...) to simplify 
