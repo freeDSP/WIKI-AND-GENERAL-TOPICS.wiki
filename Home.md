@@ -7,7 +7,7 @@ also you might find some useful stuff :-)
 
 ***
 
-**If you're interested in supporting the freeDSP project and e.g. plan to design an expansion board, please take a look at section [Common Platform](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/Common-Platform) .**
+**If you're interested in supporting the freeDSP project and e.g. plan to design an expansion board, please take a look at section [freeDSP Layout Guidelines](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/freeDSP-Layout-Guidelines) .**
 
 ***
 
@@ -18,5 +18,5 @@ Contents
 
 * [DSP Boards](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/DSP-Boards)
 * [Extensions](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/freeDSP-IO-expansions)
-* [Common Platform](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/Common-Platform) - boards, connectors etc.
+* [freeDSP Layout Guidelines](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/freeDSP-Layout-Guidelines) - boards, connectors etc.
 * [Tips & Sugesstions](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/Tips-&-Suggestions)
