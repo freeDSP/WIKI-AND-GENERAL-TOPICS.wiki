@@ -39,13 +39,13 @@ The expansion boards can either be supplied with +12 V DC via the **standard fre
 
 # MCLK distribution
 
-All main-boards and slave boards need to be synchronous to a common master clock (MCLK). Therefore the freeDSP main-boards must feature a MCLK distribution circuit, which provides several synchronous but independant MCLK outputs. These will supply a MCLK to the onboard DSP and also to each expansion board via the **standard freeDSP expansion connector**.
+All main-boards and slave boards need to be synchronous to a common master clock (MCLK). Therefore future freeDSP main-boards must feature a MCLK distribution circuit, which provides several synchronous but independant MCLK outputs. These will supply a MCLK to the onboard DSP and also to each expansion board via the **standard freeDSP expansion connector**.
 
 * freeDSP main-boards provide MCLK
 * freeDSPx expansions receive MCLK via **standard freeDSP expansion connector**
 
 
-# standard freeDSP expansion connector
+# Standard freeDSP expansion connector
 
 To connect freeDSP main-boards with expansion boards a **standard freeDSP expansion connector** was defined.
 
