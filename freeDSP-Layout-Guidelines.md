@@ -1,5 +1,12 @@
-#  Standard Board
-As discussed at meeting 4.12.2015, the Eurocard PCB format seems to fit very well to our needs. PCB width is specified to be 100mm, lenght starts at 100mm and is increased in 60mm increments. I would propose that we introduce two smallest Eurocards:
+# General
+
+As the freeDSP project grew further, some layout guidelines were defined for those who want to support the project and create their own main or expansion boards. If you want your design to be published within the freeDSP project, please make sure to comply with all recommended layout guidelines on this page.
+
+There're restrictions on the PCB board size, the power supply and a also a standard freeDSP expansion connector is defined.
+
+[//]: # (Comment)
+
+[//]: # (As discussed at meeting 4.12.2015, the Eurocard PCB format seems to fit very well to our needs. PCB width is specified to be 100mm, lenght starts at 100mm and is increased in 60mm increments. I would propose that we introduce two smallest Eurocards:)
 
 **Standard Eurocard formats:**
 
