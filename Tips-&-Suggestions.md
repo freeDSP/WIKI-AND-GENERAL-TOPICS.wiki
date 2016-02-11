@@ -1,3 +1,6 @@
+This page is still in progress. It holds some additional information / discussion about future design choices etc.
+
+
 # Opamps related
 **Interesting OpAmps for 5V supply**
 
@@ -31,4 +34,4 @@ Mosfet replacement for pass diode
 
 ## Passive components 
 
-FD2W225 - smallest 2u2 polypropylene capacitor i could found
+FD2W225 - smallest 2u2 polypropylene capacitor that was found
