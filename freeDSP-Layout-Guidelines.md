@@ -49,7 +49,7 @@ All main-boards and slave boards need to be synchronous to a common master clock
 
 To connect freeDSP main-boards with expansion boards a **standard freeDSP expansion connector** was defined.
 
-The freeDSP main-board is the **Master**, the freeDSPx expansion board is the **Slave**. The connector layout is identical for Master and Slave, but care must be taken to connect the appropriate signals to each pin.
+The freeDSP main board is the **Master**, the freeDSPx expansion board is the **Slave**. The connector layout is identical for Master and Slave, but care must be taken to connect the appropriate signals to each pin.
 
 The connector features a 8 x 2 pinheader with 2.54 mm spacing.
 
@@ -64,6 +64,22 @@ Pin definitions:
 * LRCLK - Left-Right Clock / I2S LRCLK - provided by Master
 * SDA/SCL - I2C Interface for control purposes
 * MCLK - Master Clock / provided by MCLK distribution circuit on Master to supply Slave with MCLK
+
+# Sharing files and licensing
+
+Provide all necessary files in a structured way. E.g., please use separate folders for SOURCES, GERBER, PART LIST, ... like in the [freeDSP-CLASSIC repository](https://github.com/freeDSP/freeDSP-CLASSIC). It is also encouraged to prepare a shopping basket (Reichelt, DigiKey, ...) to simplify 
+
+If you publish your work within the freeDSP project you agree to a Creative Commons Attribution Share-Alike 4.0 license. This must be stated within your files or documentation.
+
+# Documentation
+
+It's very important to provide some documentation with your files. You can upload pictures to a DOCUMENTATION folder within your repo. However, it is highly encouraged to provide some detailed information for your board in a dedicated "Getting Started Guide". Please use Google Docs for this purpose and link the document from the DOCUMENTATION folder and the [website](http://www.freeDSP.cc). There is already a standard template for this. Please contact sebastian.merchel__tu-dresden.de to get access to it. 
+
+# Logos and naming conventions
+
+You can find freeDSP logos for main boards and freeDSPx logos for expansion boards [here](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/tree/master/LOGOs). Feel free to use it on your designs as long as you comply with the above recommandations. There are also some guidelines and examples included how to modify the logos to your board name.
+
+It is easier to understand the functionality of your board at first sight if you follow a standard naming structure. Please use freeDSP**x** for expansion boards and append your main purpose at the end with mainly capital letters (e.g., freeDSPx ADAT IO x3, freeDSPx AES/SPDIF IN, freeDSPx AMP 2x20W).
 
 ***
 
