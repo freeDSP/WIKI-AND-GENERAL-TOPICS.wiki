@@ -7,7 +7,7 @@ also you might find some useful stuff :-)
 
 ***
 
-**If you're interested in supporting the freeDSP project and e.g. plan to design an expansion board, please take a look at section [freeDSP Layout Guidelines](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/freeDSP-Layout-Guidelines).**
+**If you're interested in supporting the freeDSP project and e.g. plan to design an expansion board, please take a look at section [freeDSP Guidelines](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/freeDSP-Guidelines).**
 
 (soon there will be additional information available about documentation requirements etc.)
 
