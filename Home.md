@@ -11,7 +11,7 @@ also you might find some useful stuff :-)
 
 ***
 
-This wiki will be the main place to get all the information about each freeDSP board / expansion.
+[//]: # (???This wiki will be the main place to get all the information about each freeDSP board / expansion.)
 
 If you need support for your freeDSP, please take a look at the [diyAudio.com-Forum](http://www.diyaudio.com/forums/digital-line-level/285260-freedsp-main-thread.html). 
 
