@@ -6,17 +6,24 @@ There're restrictions on the PCB board size, the power supply and a also a stand
 
 [//]: # (Comment)
 
-[//]: # (As discussed at meeting 4.12.2015, the Eurocard PCB format seems to fit very well to our needs. PCB width is specified to be 100mm, lenght starts at 100mm and is increased in 60mm increments. I would propose that we introduce two smallest Eurocards:)
+# PCB size
+
+The board size complies with the Eurocard PCB format, therefore the PCB width is specified to be 100 mm. The length should then be n x 10 mm, with n beeing a natural number. The following list shows some examples of recommended PCB sizes:
 
 **Standard Eurocard formats:**
 
-1. 100mm x 100mm
-2. 100mm x 160mm
-3. 100mm x 220mm
+1. 100 mm x 80 mm
+2. 100 mm x 100 mm
+2. 100 mm x 160 mm
+3. 100 mm x 220 mm
 
-## Specification of standard board
+[//]: # (As discussed at meeting 4.12.2015, the Eurocard PCB format seems to fit very well to our needs. PCB width is specified to be 100mm, lenght starts at 100mm and is increased in 60mm increments. I would propose that we introduce two smallest Eurocards:)
 
-* Board width - 100mm
+# Clearance
+
+A 2.5 mm keepout should be provided from the long edge of the board (the edge which is NOT fixed to be 100 mm). No components should be closer than 2.5 mm to the board's edge there. There's no keepout required at the short edge (the edge which is always 100 mm).
+The keepout is required  to provide insertion in some of the possible cases & PCB guide rails.
+
 * At lest 2.5mm keepout from long edge of the board - it's required  to provide insertion in some of the possible cases & PCB guide rails
 * Mounting holes in all four corners - 5mm from longer edge of the board
 * Mounting hole for M3 screw - 3.1mm diameter(after plating) works nice. More info [here](https://blogs.mentor.com/tom-hausherr/blog/tag/pcb-mounting-holes/)
