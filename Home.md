@@ -12,11 +12,3 @@ also you might find some useful stuff :-)
 ***
 
 This wiki will be the main place to get all the information about each freeDSP board / expansion. Work is still in progress, so please be patient.
-
-Contents
-===========
-
-* [freeDSP Layout Guidelines](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/freeDSP-Layout-Guidelines)
-* [DSP Boards](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/DSP-Boards) (still in progress)
-* [Extensions](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/freeDSP-IO-expansions) (still in progress)
-* [Tips & Sugesstions](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/wiki/Tips-&-Suggestions) (still in progress)
