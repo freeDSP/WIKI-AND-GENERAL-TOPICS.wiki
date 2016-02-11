@@ -14,6 +14,7 @@ The board size complies with the Eurocard PCB format, therefore the PCB width is
 
 1. 100 mm x 80 mm
 2. 100 mm x 100 mm
+2. 100 mm x 120 mm
 2. 100 mm x 160 mm
 3. 100 mm x 220 mm
 
@@ -28,7 +29,20 @@ The keepout is required  to provide insertion in some of the possible cases & PC
 * The board should provide mounting holes in all four corners at 5 mm distance to the corresponding board edges. 
 * Mounting holes for M3 screw - 3.1 mm diameter (after plating). (More general info about [mounting holes](https://blogs.mentor.com/tom-hausherr/blog/tag/pcb-mounting-holes/)).
 
+# Power supply
 
+The freeDSP main-boards and expansions have a main power supply of +12 V DC. A converter / regulator generates the required on-board voltages of 3.3 V, 5 V etc. Altough some current designs use linear regulators to supply these voltages, future designs should always use switching regulators for efficiency improvement.
+
+The freeDSP main-boards will always have a power input for +12V DC and also provide this voltage on each **standard freeDSP expansion connector** output to supply connected expansion boards. 
+
+The expansion boards can either be supplied with +12 V DC via the **standard freeDSP expansion connector**, or get their own power input for +12 V DC. (A jumper / switch can be applied on the expansion board to select the power source).
+
+
+# standard freeDSP expansion connector
+
+To connect freeDSP main-boards with expansion boards a **standard freeDSP expansion connector** was defined.
+
+***
 **Recommended features (not mandatory)**
 
 * Although arbitrary board depth is certainly possible, it's beneficial to stick to standard eurocard depth - 100mm and 160mm. Another popular depth among enclosure manufacturers seems to be 120mm
@@ -44,7 +58,3 @@ AKG 105 from http://www.fischerelektronik.de
 1455 Series from Hammond Mfg. http://www.hammondmfg.com/1455.htm
 
 Galaxy series from Modushop.biz
-
-**Update 3.1.2016 Pitrsek**
-
-It seems that 100mm long Eurocard is too short for me, but 160mm seems unreasonable long. What size of pcb do you think you will use? Please do let me know, Pitrsek
