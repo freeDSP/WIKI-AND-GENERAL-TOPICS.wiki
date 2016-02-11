@@ -55,14 +55,22 @@ The connector features a 8 x 2 pinheader with 2.54 mm spacing.
 
 ![Standard freeDSP expansion connector](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/blob/master/Images/Wiki/standard_freeDSP_expansion_header.PNG)
 
+Pin definitions:
+
+* +12V - main power supplied from Master to slave
+* MDI - Master Data In / I2S Data In of Master DSP / I2S Data Out of Slave
+* MDO - Master Data Out / I2S Data Out of Master DSP / I2S Data In of Slave
+* BCLK - Bit Clock / I2S BCLK - provided by Master
+* LRCLK - Left-Right Clock / I2S LRCLK - provided by Master
+* SDA/SCL - I2C Interface for control purposes
+* MCLK - Master Clock / provided by MCLK distribution circuit on Master to supply Slave with MCLK
+
 ***
+
 **Recommended features (not mandatory)**
 
-* Although arbitrary board depth is certainly possible, it's beneficial to stick to standard eurocard depth - 100mm and 160mm. Another popular depth among enclosure manufacturers seems to be 120mm
 * Rounded corners - this eases insertion into enclosures, and looks nice too
-* Mounting hole distance from 100mm edge 5mm
 * Plated mounting holes at audio connectors edge - to provide correct ground path. More info [here](http://audioxpress.com/assets/upload/files/grounding_tutorial.pdf)
-
 
 **Suitable enclosures**
 
