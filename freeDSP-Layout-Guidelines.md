@@ -73,7 +73,7 @@ If you publish your work within the freeDSP project you agree to a Creative Comm
 
 # Documentation
 
-It's very important to provide some documentation with your files. You can upload pictures to a DOCUMENTATION folder within your repo. However, it is highly encouraged to provide some detailed information for your board in a dedicated "Getting Started Guide". Please use Google Docs for this purpose and link the document from the DOCUMENTATION folder and the [website](http://www.freeDSP.cc). There is already a standard template for this. Please contact sebastian.merchel__tu-dresden.de to get access to it. 
+It's very important to provide some documentation with your files. You can upload pictures to a DOCUMENTATION folder within your repo. However, it is highly encouraged to provide some detailed information for your board in a dedicated "Getting Started Guide". Please use Google Docs for this purpose and link the document from the DOCUMENTATION folder and the [website](http://www.freeDSP.cc). There is already a standard template for documentation. Please contact sebastian.merchel__tu-dresden.de to get access to it. 
 
 # Logos and naming conventions
 
