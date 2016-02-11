@@ -37,6 +37,13 @@ The freeDSP main-boards will always have a power input for +12V DC and also prov
 
 The expansion boards can either be supplied with +12 V DC via the **standard freeDSP expansion connector**, or get their own power input for +12 V DC. (A jumper / switch can be applied on the expansion board to select the power source).
 
+# MCLK distribution
+
+All main-boards and slave boards need to be synchronous to a common master clock (MCLK). Therefore the freeDSP main-boards must feature a MCLK distribution circuit, which provides several synchronous but independant MCLK outputs. These will supply a MCLK to the onboard DSP and also to each expansion board via the **standard freeDSP expansion connector**.
+
+* freeDSP main-boards provide MCLK
+* freeDSPx expansions receive MCLK via **standard freeDSP expansion connector**
+
 
 # standard freeDSP expansion connector
 
