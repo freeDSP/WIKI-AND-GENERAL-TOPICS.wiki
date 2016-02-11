@@ -79,7 +79,12 @@ It's very important to provide some documentation with your files. You can uploa
 
 You can find freeDSP logos for main boards and freeDSPx logos for expansion boards [here](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/tree/master/LOGOs). Feel free to use it on your designs as long as you comply with the above recommandations. There are also some guidelines and examples included how to modify the logos to your board name.
 
-It is easier to understand the functionality of your board at first sight if you follow a standard naming structure. Please use freeDSP**x** for expansion boards and append your main purpose at the end with mainly capital letters (e.g., freeDSPx ADAT IO x3, freeDSPx AES/SPDIF IN, freeDSPx AMP 2x20W).
+It is easier to understand the functionality of your board at first sight if you follow a standard naming structure. Please use freeDSP**x** for expansion boards and append your main purpose at the end with mainly capital letters,e.g.: 
+
+* freeDSPx ADAT IO x3
+* freeDSPx AES/SPDIF IN
+* freeDSPx AMP 2x20W
+...
 
 ***
 
