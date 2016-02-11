@@ -49,6 +49,12 @@ All main-boards and slave boards need to be synchronous to a common master clock
 
 To connect freeDSP main-boards with expansion boards a **standard freeDSP expansion connector** was defined.
 
+The freeDSP main-board is the **Master**, the freeDSPx expansion board is the **Slave**. The connector layout is identical for Master and Slave, but care must be taken to connect the appropriate signals to each pin.
+
+The connector features a 8 x 2 pinheader with 2.54 mm spacing.
+
+![Standard freeDSP expansion connector](https://github.com/freeDSP/WIKI-AND-GENERAL-TOPICS/blob/master/Images/Wiki/standard_freeDSP_expansion_header.PNG)
+
 ***
 **Recommended features (not mandatory)**
 
