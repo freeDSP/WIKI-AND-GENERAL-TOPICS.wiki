@@ -41,7 +41,7 @@ The freeDSP main-boards and expansions have a main power supply of +12 V DC. A c
 
 The freeDSP main-boards will always have a power input for +12V DC and also provide this voltage on each **standard freeDSP expansion connector** output to supply connected expansion boards. 
 
-The expansion boards can either be supplied with +12 V DC via the **standard freeDSP expansion connector**, or get their own power input for +12 V DC. (A jumper / switch can be applied on the expansion board to select the power source).
+The expansion boards can either be supplied with +12 V DC via the **standard freeDSP expansion connector**, or get their own power input. (A jumper / switch can be applied on the expansion board to select the power source).
 
 # MCLK distribution
 
