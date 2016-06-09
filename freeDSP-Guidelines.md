@@ -18,13 +18,15 @@ The board size complies with the Eurocard PCB format, therefore the PCB width is
 2. 100 mm x 160 mm
 3. 100 mm x 220 mm
 
+Front panel connectors should be placed at the fixed 100 mm side.
+
 # Footprints
 
 It is highly recommended to use SMD components. If available, use 1206 sized footprints. For best results use symbols and footprints to be found in the [freeDSP-KiCadLibrary](https://github.com/freeDSP/freeDSP-KiCadLibrary).
 
 # Clearance
 
-A 2.5 mm keepout should be provided from the long edge of the board (the edge which is NOT fixed to be 100 mm). No components should be closer than 2.5 mm to the board's edge there. There's no keepout required at the short edge (the edge which is always 100 mm).
+A 2.5 mm keepout should be provided from the side edge of the board (the edge which is NOT fixed to be 100 mm). No components should be closer than 2.5 mm to the board's edge there. There's no keepout required at the front and back edge (the edge which is always 100 mm).
 
 The keepout is required  to provide insertion in some of the possible cases & PCB guide rails.
 
