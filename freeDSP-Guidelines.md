@@ -20,7 +20,7 @@ The board size complies with the Eurocard PCB format, therefore the PCB width is
 
 # Footprints
 
-It is highly encouraged to use SMD components. If available, use 1206 sized footprints. For best results use symbols and footprints to be found in the [freeDSP-KiCadLibrary](https://github.com/freeDSP/freeDSP-KiCadLibrary).
+It is highly recommended to use SMD components. If available, use 1206 sized footprints. For best results use symbols and footprints to be found in the [freeDSP-KiCadLibrary](https://github.com/freeDSP/freeDSP-KiCadLibrary).
 
 # Clearance
 
