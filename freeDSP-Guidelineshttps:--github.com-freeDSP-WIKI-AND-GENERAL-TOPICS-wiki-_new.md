@@ -22,7 +22,7 @@ Front panel connectors should be placed at the fixed 100 mm side.
 
 # Footprints
 
-It is highly recommended to use SMD components. If available, use 0805 sized footprints. For best results use symbols and footprints to be found in the [freeDSP-KiCadLibrary](https://github.com/freeDSP/freeDSP-KiCadLibrary).
+It is highly recommended to use SMD components. If possible, use 1206 sized footprints. If space is limited, also 0805 sized footprints would be possible. For best results use symbols and footprints to be found in the [freeDSP-KiCadLibrary](https://github.com/freeDSP/freeDSP-KiCadLibrary).
 
 # Clearance
 
